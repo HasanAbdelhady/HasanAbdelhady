@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Hasan!
 
-### 🚀An Up-and-coming AI-Driven Software Engineer 
+### 🚀A Software Engineer and an upcoming AI Researcher
 
 
 ### 🌱 **What I'm working on**
