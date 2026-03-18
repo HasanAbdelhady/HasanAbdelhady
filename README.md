@@ -4,6 +4,8 @@
 
 
 ### 🌱 **What I'm working on**
+
+- Building Scalable Odoo ERP Systems that leverage AI and follows software best-practices
 - **Guide Me**: A Study-guidance platform designed to help you study better, faster, and in a more personalized way, based on LLMs and AI Agents
 - **Soilitical**: An AI-based service to help landowners determine which crops to grow for optimal yields and sustainability. Live Demo: [soilitical.netlify.app](https://soilitical.netlify.app/)
 - Developing and maintaining **Carbonless**. Live On: [carbonless-eg.com](https://carbonless-eg.com/)
