@@ -2,7 +2,7 @@
 
 ### 🚀 Software Engineer | AI Research Master's Student
 
-I'm an Egyptian software engineer currently pursuing a Master's degree at **Ritsumeikan University, Japan**, as a **JICA ABE Initiative scholar**.
+I'm software engineer currently pursuing a Master's degree at **Ritsumeikan University, Japan**.
 
 My interests sit at the intersection of software engineering and applied AI, particularly how Large Language Models can support more personalized and effective learning experiences.
 
